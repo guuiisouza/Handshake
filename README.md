@@ -4,6 +4,8 @@
 
 **An interactive, scroll-driven storytelling experience delivered as an installable Progressive Web App on Cloudflare's edge.**
 
+[![Live Site](https://img.shields.io/badge/Live_Site-handshake.gui4lemos.workers.dev-b44cff?style=for-the-badge&logo=cloudflare&logoColor=white)](https://handshake.gui4lemos.workers.dev)
+
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
@@ -28,6 +30,8 @@ Handshake is a personal web project built as a gift: a single-page, mobile-first
 The name comes from the TCP **three-way handshake** (`SYN → SYN-ACK → ACK`), which the final scene animates as a metaphor for two endpoints establishing a connection.
 
 Technically, the project combines a hand-written **WebGL shader**, procedural **pixel-art rendering**, a **real cartographic projection** of the globe, a custom **gesture-based page navigator**, and a small **serverless API** running on Cloudflare Workers with KV storage and transactional email.
+
+**Live:** <https://handshake.gui4lemos.workers.dev> — best viewed on a phone, or installed to the iOS Home Screen.
 
 > [!NOTE]
 > The content (photos, text) is personal. This README documents the engineering behind it.
@@ -189,7 +193,7 @@ node scripts/gerar-mapa.mjs   # rewrites src/mapa.ts
 
 ## Deployment
 
-The app is deployed to **Cloudflare Workers** with **Static Assets**, configured in `wrangler.jsonc`:
+The app is live at **<https://handshake.gui4lemos.workers.dev>**, deployed to **Cloudflare Workers** with **Static Assets**, configured in `wrangler.jsonc`:
 
 - `assets.directory: ./dist` serves the Vite build output.
 - `run_worker_first: ["/api/*"]` invokes the Worker only for API routes.

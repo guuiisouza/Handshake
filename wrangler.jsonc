@@ -10,11 +10,14 @@
     // sendo entregues direto pela Cloudflare, exatamente como antes.
     "run_worker_first": ["/api/*"]
   },
-  // "Caderninho" de dados da Cloudflare: guarda a escolha e as tentativas
+  // "Caderninho" de dados da Cloudflare: guarda a escolha e as tentativas.
+  // id: o de verdade (site publicado). preview_id: um separado, só para
+  // testes com "wrangler dev --remote", para um teste nunca virar o voto dela.
   "kv_namespaces": [
     {
       "binding": "VOTOS",
-      "id": "7df3dc98f03d46e38ad89c34d5e594ee"
+      "id": "7df3dc98f03d46e38ad89c34d5e594ee",
+      "preview_id": "733dd89402fc4e39982ec027e1075165"
     }
   ]
 }
